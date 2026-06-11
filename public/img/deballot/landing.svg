@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f1a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#ffffff" stroke-width="0.3" opacity="0.03">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="300" y1="0" x2="300" y2="675"/>
+    <line x1="600" y1="0" x2="600" y2="675"/>
+    <line x1="900" y1="0" x2="900" y2="675"/>
+  </g>
+
+  <!-- Nav -->
+  <rect x="0" y="0" width="1200" height="64" fill="#0d1117" opacity="0.95"/>
+  <rect x="60" y="17" width="30" height="30" rx="6" fill="#22c55e"/>
+  <text x="75" y="37" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="800" font-size="14" text-anchor="middle">✓</text>
+  <text x="100" y="38" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="800" font-size="18">DeBallot</text>
+  <text x="800" y="38" fill="#4b5563" font-family="system-ui,sans-serif" font-size="13">NEAR Protocol · Blockchain Secured</text>
+  <rect x="1060" y="17" width="110" height="32" rx="8" fill="#22c55e"/>
+  <text x="1115" y="37" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="700" font-size="13" text-anchor="middle">Cast Vote</text>
+
+  <!-- Page heading -->
+  <text x="60" y="108" fill="#f9fafb" font-family="system-ui,sans-serif" font-weight="800" font-size="26">Active Elections</text>
+  <text x="60" y="132" fill="#6b7280" font-family="system-ui,sans-serif" font-size="14">Tamper-proof · Decentralized · Transparent</text>
+
+  <!-- Blockchain status bar -->
+  <rect x="60" y="148" width="1080" height="44" rx="10" fill="#0d2318" stroke="#22c55e" stroke-width="1"/>
+  <circle cx="88" cy="170" r="7" fill="#22c55e"/>
+  <text x="106" y="175" fill="#22c55e" font-family="system-ui,sans-serif" font-weight="700" font-size="13">NEAR Blockchain Connected</text>
+  <text x="400" y="175" fill="#4b5563" font-family="system-ui,sans-serif" font-size="12">Block #88,241,994</text>
+  <text x="600" y="175" fill="#4b5563" font-family="system-ui,sans-serif" font-size="12">Network: mainnet</text>
+  <text x="800" y="175" fill="#4b5563" font-family="system-ui,sans-serif" font-size="12">Smart Contract: deballot.near</text>
+  <text x="1120" y="175" fill="#22c55e" font-family="system-ui,sans-serif" font-size="12" text-anchor="end">✓ Verified</text>
+
+  <!-- Election cards -->
+  <g transform="translate(60, 212)">
+    <!-- Card 1: Active election, highlighted -->
+    <rect x="0" y="0" width="520" height="210" rx="14" fill="#0d1f0d" stroke="#22c55e" stroke-width="1.5"/>
+    <rect x="0" y="0" width="520" height="5" rx="2" fill="#22c55e"/>
+
+    <g transform="translate(24, 24)">
+      <rect x="0" y="0" width="56" height="22" rx="11" fill="#14532d"/>
+      <text x="28" y="15" fill="#22c55e" font-family="system-ui,sans-serif" font-weight="700" font-size="10" text-anchor="middle">● LIVE</text>
+      <text x="420" y="15" fill="#4b5563" font-family="system-ui,sans-serif" font-size="11" text-anchor="end">Ends in 2d 14h</text>
+
+      <text x="0" y="56" fill="#f9fafb" font-family="system-ui,sans-serif" font-weight="700" font-size="18">Student Council Election 2024</text>
+      <text x="0" y="78" fill="#6b7280" font-family="system-ui,sans-serif" font-size="13">Shaastrarth University · 3 Candidates</text>
+
+      <!-- Vote bars -->
+      <g transform="translate(0, 96)">
+        <text x="0" y="14" fill="#d1d5db" font-family="system-ui,sans-serif" font-size="12">Alice M.</text>
+        <rect x="90" y="4" width="290" height="10" rx="5" fill="#1f2937"/>
+        <rect x="90" y="4" width="203" height="10" rx="5" fill="#22c55e"/>
+        <text x="390" y="14" fill="#22c55e" font-family="system-ui,sans-serif" font-weight="700" font-size="12">44%</text>
+
+        <text x="0" y="36" fill="#d1d5db" font-family="system-ui,sans-serif" font-size="12">Bob K.</text>
+        <rect x="90" y="26" width="290" height="10" rx="5" fill="#1f2937"/>
+        <rect x="90" y="26" width="145" height="10" rx="5" fill="#60a5fa"/>
+        <text x="390" y="36" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="12">31%</text>
+
+        <text x="0" y="58" fill="#d1d5db" font-family="system-ui,sans-serif" font-size="12">Carol T.</text>
+        <rect x="90" y="48" width="290" height="10" rx="5" fill="#1f2937"/>
+        <rect x="90" y="48" width="116" height="10" rx="5" fill="#a78bfa"/>
+        <text x="390" y="58" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="12">25%</text>
+      </g>
+
+      <text x="0" y="165" fill="#4b5563" font-family="system-ui,sans-serif" font-size="11">1,284 total votes · Smart contract verified</text>
+    </g>
+
+    <!-- Card 2: Closed election -->
+    <rect x="540" y="0" width="520" height="210" rx="14" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+    <g transform="translate(564, 24)">
+      <rect x="0" y="0" width="60" height="22" rx="11" fill="#1f2937"/>
+      <text x="30" y="15" fill="#4b5563" font-family="system-ui,sans-serif" font-weight="700" font-size="10" text-anchor="middle">CLOSED</text>
+      <text x="420" y="15" fill="#4b5563" font-family="system-ui,sans-serif" font-size="11" text-anchor="end">Ended Jun 1, 2024</text>
+
+      <text x="0" y="56" fill="#9ca3af" font-family="system-ui,sans-serif" font-weight="700" font-size="18">Best Research Paper Award</text>
+      <text x="0" y="78" fill="#4b5563" font-family="system-ui,sans-serif" font-size="13">Shaastrarth 2022 · 2 Nominees</text>
+
+      <g transform="translate(0, 96)">
+        <text x="0" y="14" fill="#6b7280" font-family="system-ui,sans-serif" font-size="12">DeBallot Team</text>
+        <rect x="100" y="4" width="280" height="10" rx="5" fill="#1f2937"/>
+        <rect x="100" y="4" width="196" height="10" rx="5" fill="#4b5563"/>
+        <text x="390" y="14" fill="#6b7280" font-family="system-ui,sans-serif" font-size="12">70%</text>
+
+        <text x="0" y="36" fill="#6b7280" font-family="system-ui,sans-serif" font-size="12">Team B</text>
+        <rect x="100" y="26" width="280" height="10" rx="5" fill="#1f2937"/>
+        <rect x="100" y="26" width="84" height="10" rx="5" fill="#374151"/>
+        <text x="390" y="36" fill="#6b7280" font-family="system-ui,sans-serif" font-size="12">30%</text>
+      </g>
+
+      <text x="0" y="165" fill="#374151" font-family="system-ui,sans-serif" font-size="11">420 total votes · Results immutable on chain</text>
+    </g>
+  </g>
+
+  <!-- TX Hash trail -->
+  <g transform="translate(60, 444)">
+    <text x="0" y="0" fill="#6b7280" font-family="system-ui,sans-serif" font-weight="600" font-size="11" letter-spacing="2">RECENT BLOCKCHAIN TRANSACTIONS</text>
+    <g transform="translate(0, 16)" font-family="system-ui,sans-serif" font-size="12">
+      <rect x="0" y="0" width="1080" height="42" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+      <circle cx="24" cy="21" r="6" fill="#22c55e"/>
+      <text x="42" y="26" fill="#22c55e" font-weight="700">Vote Cast</text>
+      <text x="130" y="26" fill="#4b5563">0x3f7a...d92e</text>
+      <text x="400" y="26" fill="#4b5563">alice.near → deballot.near</text>
+      <text x="700" y="26" fill="#4b5563">Block #88,241,990</text>
+      <text x="1060" y="26" fill="#22c55e" text-anchor="end">✓ Confirmed</text>
+
+      <rect x="0" y="50" width="1080" height="42" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+      <circle cx="24" cy="71" r="6" fill="#22c55e"/>
+      <text x="42" y="76" fill="#22c55e" font-weight="700">Vote Cast</text>
+      <text x="130" y="76" fill="#4b5563">0x8c2b...14fa</text>
+      <text x="400" y="76" fill="#4b5563">bob.near → deballot.near</text>
+      <text x="700" y="76" fill="#4b5563">Block #88,241,985</text>
+      <text x="1060" y="76" fill="#22c55e" text-anchor="end">✓ Confirmed</text>
+
+      <rect x="0" y="100" width="1080" height="42" rx="8" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+      <circle cx="24" cy="121" r="6" fill="#60a5fa"/>
+      <text x="42" y="126" fill="#60a5fa" font-weight="700">Election Created</text>
+      <text x="170" y="126" fill="#4b5563">0x1d5c...88ab</text>
+      <text x="400" y="126" fill="#4b5563">admin.near → deballot.near</text>
+      <text x="700" y="126" fill="#4b5563">Block #88,200,001</text>
+      <text x="1060" y="126" fill="#22c55e" text-anchor="end">✓ Confirmed</text>
+    </g>
+  </g>
+</svg>

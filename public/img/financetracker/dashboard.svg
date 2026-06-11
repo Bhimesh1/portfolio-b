@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1" fill="#d1d5db" opacity="0.4"/>
+  </pattern>
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+
+  <!-- Nav -->
+  <rect x="0" y="0" width="1200" height="64" fill="#ffffff" stroke="#f1f5f9" stroke-width="1"/>
+  <rect x="60" y="17" width="30" height="30" rx="6" fill="#007AFF"/>
+  <text x="75" y="37" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="800" font-size="16" text-anchor="middle">$</text>
+  <text x="100" y="38" fill="#111827" font-family="system-ui,sans-serif" font-weight="800" font-size="18">FinanceTracker</text>
+
+  <!-- Section title -->
+  <text x="60" y="108" fill="#111827" font-family="system-ui,sans-serif" font-weight="800" font-size="24">Analytics Dashboard</text>
+  <text x="60" y="132" fill="#6b7280" font-family="system-ui,sans-serif" font-size="14">Full spending breakdown · June 2024</text>
+
+  <!-- Left column: Monthly spend chart (bar chart) -->
+  <g transform="translate(60, 160)">
+    <text x="0" y="0" fill="#374151" font-family="system-ui,sans-serif" font-weight="700" font-size="15">Monthly Spending</text>
+    <rect x="0" y="14" width="520" height="240" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+
+    <!-- Chart bars -->
+    <g transform="translate(30, 220)" font-family="system-ui,sans-serif" font-size="11" fill="#9ca3af" text-anchor="middle">
+      <!-- Jan -->
+      <rect x="0" y="-120" width="40" height="120" rx="4" fill="#bfdbfe"/>
+      <text x="20" y="16">Jan</text>
+      <!-- Feb -->
+      <rect x="56" y="-90" width="40" height="90" rx="4" fill="#bfdbfe"/>
+      <text x="76" y="16">Feb</text>
+      <!-- Mar -->
+      <rect x="112" y="-140" width="40" height="140" rx="4" fill="#bfdbfe"/>
+      <text x="132" y="16">Mar</text>
+      <!-- Apr -->
+      <rect x="168" y="-100" width="40" height="100" rx="4" fill="#bfdbfe"/>
+      <text x="188" y="16">Apr</text>
+      <!-- May -->
+      <rect x="224" y="-110" width="40" height="110" rx="4" fill="#bfdbfe"/>
+      <text x="244" y="16">May</text>
+      <!-- Jun (current - highlighted) -->
+      <rect x="280" y="-160" width="40" height="160" rx="4" fill="#007AFF"/>
+      <text x="300" y="16" fill="#007AFF" font-weight="700">Jun</text>
+      <text x="300" y="-168" fill="#007AFF" font-weight="700" font-size="12">$2,148</text>
+    </g>
+  </g>
+
+  <!-- Spending categories donut-style breakdown -->
+  <g transform="translate(640, 160)">
+    <text x="0" y="0" fill="#374151" font-family="system-ui,sans-serif" font-weight="700" font-size="15">Spending by Category</text>
+    <rect x="0" y="14" width="500" height="240" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+
+    <!-- Simple ring representation using arcs -->
+    <circle cx="130" cy="134" r="80" fill="none" stroke="#e5e7eb" stroke-width="22"/>
+    <!-- Housing 45% -->
+    <circle cx="130" cy="134" r="80" fill="none" stroke="#007AFF" stroke-width="22" stroke-dasharray="226 276" stroke-dashoffset="69" transform="rotate(-90 130 134)"/>
+    <!-- Food 20% -->
+    <circle cx="130" cy="134" r="80" fill="none" stroke="#10b981" stroke-width="22" stroke-dasharray="100 402" stroke-dashoffset="-157" transform="rotate(-90 130 134)"/>
+    <!-- Entertainment 15% -->
+    <circle cx="130" cy="134" r="80" fill="none" stroke="#ef4444" stroke-width="22" stroke-dasharray="75 427" stroke-dashoffset="-257" transform="rotate(-90 130 134)"/>
+    <!-- Other 20% -->
+    <circle cx="130" cy="134" r="80" fill="none" stroke="#f59e0b" stroke-width="22" stroke-dasharray="100 402" stroke-dashoffset="-332" transform="rotate(-90 130 134)"/>
+    <text x="130" y="128" fill="#111827" font-family="system-ui,sans-serif" font-weight="800" font-size="20" text-anchor="middle">$2,148</text>
+    <text x="130" y="148" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="11" text-anchor="middle">total spent</text>
+
+    <!-- Legend -->
+    <g transform="translate(260, 50)" font-family="system-ui,sans-serif" font-size="13">
+      <rect x="0" y="0" width="12" height="12" rx="2" fill="#007AFF"/>
+      <text x="20" y="11" fill="#374151">Housing</text>
+      <text x="220" y="11" fill="#374151" text-anchor="end">$1,400 · 45%</text>
+
+      <rect x="0" y="30" width="12" height="12" rx="2" fill="#10b981"/>
+      <text x="20" y="41" fill="#374151">Food</text>
+      <text x="220" y="41" fill="#374151" text-anchor="end">$340 · 16%</text>
+
+      <rect x="0" y="60" width="12" height="12" rx="2" fill="#ef4444"/>
+      <text x="20" y="71" fill="#ef4444" font-weight="600">Entertainment ⚠</text>
+      <text x="220" y="71" fill="#ef4444" text-anchor="end">$320 · 15%</text>
+
+      <rect x="0" y="90" width="12" height="12" rx="2" fill="#f59e0b"/>
+      <text x="20" y="101" fill="#374151">Transport</text>
+      <text x="220" y="101" fill="#374151" text-anchor="end">$88 · 4%</text>
+
+      <rect x="0" y="120" width="12" height="12" rx="2" fill="#e5e7eb"/>
+      <text x="20" y="131" fill="#374151">Other</text>
+      <text x="220" y="131" fill="#374151" text-anchor="end">$200 · 9%</text>
+    </g>
+  </g>
+
+  <!-- Threshold alerts -->
+  <g transform="translate(60, 430)">
+    <text x="0" y="0" fill="#374151" font-family="system-ui,sans-serif" font-weight="700" font-size="15">Threshold Alerts</text>
+    <g transform="translate(0, 16)">
+      <rect x="0" y="0" width="520" height="50" rx="10" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+      <rect x="0" y="0" width="5" height="50" rx="2" fill="#ef4444"/>
+      <text x="20" y="22" fill="#991b1b" font-family="system-ui,sans-serif" font-weight="700" font-size="13">⚠ Entertainment budget exceeded</text>
+      <text x="20" y="40" fill="#b91c1c" font-family="system-ui,sans-serif" font-size="12">$320 spent — $20 over your $300 limit</text>
+
+      <rect x="0" y="58" width="520" height="50" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1"/>
+      <rect x="0" y="58" width="5" height="50" rx="2" fill="#f59e0b"/>
+      <text x="20" y="80" fill="#92400e" font-family="system-ui,sans-serif" font-weight="700" font-size="13">⚡ Savings goal 81% reached</text>
+      <text x="20" y="98" fill="#b45309" font-family="system-ui,sans-serif" font-size="12">$12,100 of $15,000 goal · On track for August</text>
+    </g>
+  </g>
+
+  <!-- Right: Recent transactions detail -->
+  <g transform="translate(640, 430)">
+    <text x="0" y="0" fill="#374151" font-family="system-ui,sans-serif" font-weight="700" font-size="15">Transaction History</text>
+    <g transform="translate(0, 16)" font-family="system-ui,sans-serif" font-size="12">
+      <rect x="0" y="0" width="500" height="200" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+      <g transform="translate(16, 0)">
+        <line x1="0" y1="40" x2="468" y2="40" stroke="#f9fafb" stroke-width="1"/>
+        <text x="0" y="27" fill="#9ca3af">Jun 8</text>
+        <text x="70" y="27" fill="#374151">Spotify</text>
+        <text x="460" y="27" fill="#ef4444" text-anchor="end">−$9.99</text>
+
+        <text x="0" y="63" fill="#9ca3af">Jun 6</text>
+        <text x="70" y="63" fill="#374151">Grocery Store</text>
+        <text x="460" y="63" fill="#ef4444" text-anchor="end">−$78.40</text>
+        <line x1="0" y1="72" x2="468" y2="72" stroke="#f9fafb" stroke-width="1"/>
+
+        <text x="0" y="95" fill="#9ca3af">Jun 5</text>
+        <text x="70" y="95" fill="#374151">Netflix</text>
+        <text x="460" y="95" fill="#ef4444" text-anchor="end">−$15.99</text>
+        <line x1="0" y1="104" x2="468" y2="104" stroke="#f9fafb" stroke-width="1"/>
+
+        <text x="0" y="127" fill="#9ca3af">Jun 3</text>
+        <text x="70" y="127" fill="#374151">Bus Pass</text>
+        <text x="460" y="127" fill="#ef4444" text-anchor="end">−$40.00</text>
+        <line x1="0" y1="136" x2="468" y2="136" stroke="#f9fafb" stroke-width="1"/>
+
+        <text x="0" y="159" fill="#9ca3af">Jun 1</text>
+        <text x="70" y="159" fill="#374151" font-weight="600">Salary Deposit</text>
+        <text x="460" y="159" fill="#10b981" font-weight="700" text-anchor="end">+$3,200</text>
+      </g>
+    </g>
+  </g>
+</svg>

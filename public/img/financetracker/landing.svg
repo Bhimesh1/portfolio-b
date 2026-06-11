@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1" fill="#d1d5db" opacity="0.4"/>
+  </pattern>
+  <rect width="1200" height="675" fill="#f8fafc"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+
+  <!-- Nav -->
+  <rect x="0" y="0" width="1200" height="64" fill="#ffffff" stroke="#f1f5f9" stroke-width="1"/>
+  <rect x="60" y="17" width="30" height="30" rx="6" fill="#007AFF"/>
+  <text x="75" y="37" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="800" font-size="16" text-anchor="middle">$</text>
+  <text x="100" y="38" fill="#111827" font-family="system-ui,sans-serif" font-weight="800" font-size="18">FinanceTracker</text>
+  <text x="310" y="38" fill="#6b7280" font-family="system-ui,sans-serif" font-size="14">Overview</text>
+  <text x="400" y="38" fill="#6b7280" font-family="system-ui,sans-serif" font-size="14">Accounts</text>
+  <text x="495" y="38" fill="#6b7280" font-family="system-ui,sans-serif" font-size="14">Budget</text>
+  <text x="570" y="38" fill="#6b7280" font-family="system-ui,sans-serif" font-size="14">Analytics</text>
+  <rect x="1090" y="17" width="90" height="32" rx="8" fill="#007AFF"/>
+  <text x="1135" y="37" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="600" font-size="13" text-anchor="middle">+ Add</text>
+
+  <!-- Page title -->
+  <text x="60" y="108" fill="#111827" font-family="system-ui,sans-serif" font-weight="800" font-size="26">Good morning, Bhimesh 👋</text>
+  <text x="60" y="132" fill="#6b7280" font-family="system-ui,sans-serif" font-size="14">Here's your financial overview for June 2024</text>
+
+  <!-- Account balance cards row -->
+  <g transform="translate(60, 152)">
+    <!-- Total Net Worth -->
+    <rect x="0" y="0" width="260" height="100" rx="12" fill="#007AFF"/>
+    <text x="20" y="28" fill="rgba(255,255,255,0.75)" font-family="system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="1">NET WORTH</text>
+    <text x="20" y="62" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="800" font-size="30">$24,830</text>
+    <text x="20" y="84" fill="rgba(255,255,255,0.7)" font-family="system-ui,sans-serif" font-size="12">↑ $1,240 this month</text>
+
+    <!-- Checking -->
+    <rect x="276" y="0" width="220" height="100" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="296" y="28" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="1">CHECKING</text>
+    <text x="296" y="62" fill="#111827" font-family="system-ui,sans-serif" font-weight="700" font-size="26">$3,412</text>
+    <text x="296" y="84" fill="#10b981" font-family="system-ui,sans-serif" font-size="12">↑ $340 from last month</text>
+
+    <!-- Savings -->
+    <rect x="512" y="0" width="220" height="100" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="532" y="28" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="1">SAVINGS</text>
+    <text x="532" y="62" fill="#111827" font-family="system-ui,sans-serif" font-weight="700" font-size="26">$12,100</text>
+    <text x="532" y="84" fill="#10b981" font-family="system-ui,sans-serif" font-size="12">↑ $500 this month</text>
+
+    <!-- Investments -->
+    <rect x="748" y="0" width="220" height="100" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1"/>
+    <text x="768" y="28" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="1">INVESTMENTS</text>
+    <text x="768" y="62" fill="#111827" font-family="system-ui,sans-serif" font-weight="700" font-size="26">$9,318</text>
+    <text x="768" y="84" fill="#ef4444" font-family="system-ui,sans-serif" font-size="12">↓ $120 this week</text>
+  </g>
+
+  <!-- Budget section -->
+  <g transform="translate(60, 276)">
+    <text x="0" y="0" fill="#374151" font-family="system-ui,sans-serif" font-weight="700" font-size="16">Monthly Budget</text>
+    <text x="900" y="0" fill="#007AFF" font-family="system-ui,sans-serif" font-size="13" text-anchor="end">June 2024</text>
+
+    <!-- Budget rows -->
+    <g transform="translate(0, 18)">
+      <!-- Housing -->
+      <text x="0" y="20" fill="#374151" font-family="system-ui,sans-serif" font-size="13">Housing</text>
+      <rect x="120" y="8" width="680" height="10" rx="5" fill="#f1f5f9"/>
+      <rect x="120" y="8" width="476" height="10" rx="5" fill="#007AFF"/>
+      <text x="810" y="20" fill="#374151" font-family="system-ui,sans-serif" font-size="13">$1,400 / $2,000</text>
+
+      <!-- Food -->
+      <text x="0" y="52" fill="#374151" font-family="system-ui,sans-serif" font-size="13">Food</text>
+      <rect x="120" y="40" width="680" height="10" rx="5" fill="#f1f5f9"/>
+      <rect x="120" y="40" width="544" height="10" rx="5" fill="#10b981"/>
+      <text x="810" y="52" fill="#374151" font-family="system-ui,sans-serif" font-size="13">$340 / $425</text>
+
+      <!-- Transport -->
+      <text x="0" y="84" fill="#374151" font-family="system-ui,sans-serif" font-size="13">Transport</text>
+      <rect x="120" y="72" width="680" height="10" rx="5" fill="#f1f5f9"/>
+      <rect x="120" y="72" width="272" height="10" rx="5" fill="#f59e0b"/>
+      <text x="810" y="84" fill="#374151" font-family="system-ui,sans-serif" font-size="13">$80 / $200</text>
+
+      <!-- Entertainment — over budget -->
+      <text x="0" y="116" fill="#ef4444" font-family="system-ui,sans-serif" font-size="13">Entertainment</text>
+      <rect x="120" y="104" width="680" height="10" rx="5" fill="#f1f5f9"/>
+      <rect x="120" y="104" width="680" height="10" rx="5" fill="#ef4444"/>
+      <text x="810" y="116" fill="#ef4444" font-family="system-ui,sans-serif" font-weight="600" font-size="13">$320 / $300 ⚠</text>
+    </g>
+  </g>
+
+  <!-- Recent transactions -->
+  <g transform="translate(60, 510)">
+    <text x="0" y="0" fill="#374151" font-family="system-ui,sans-serif" font-weight="700" font-size="16">Recent Transactions</text>
+    <g transform="translate(0, 16)" font-family="system-ui,sans-serif" font-size="13">
+      <rect x="0" y="0" width="1080" height="38" rx="8" fill="#ffffff" stroke="#f1f5f9" stroke-width="1"/>
+      <circle cx="24" cy="19" r="10" fill="#dbeafe"/>
+      <text x="24" y="24" fill="#007AFF" font-size="12" text-anchor="middle" font-weight="700">S</text>
+      <text x="46" y="24" fill="#374151">Spotify Premium</text>
+      <text x="250" y="24" fill="#9ca3af">Entertainment</text>
+      <text x="500" y="24" fill="#9ca3af">Jun 8, 2024</text>
+      <text x="1060" y="24" fill="#ef4444" text-anchor="end">−$9.99</text>
+
+      <rect x="0" y="46" width="1080" height="38" rx="8" fill="#ffffff" stroke="#f1f5f9" stroke-width="1"/>
+      <circle cx="24" cy="65" r="10" fill="#d1fae5"/>
+      <text x="24" y="70" fill="#10b981" font-size="12" text-anchor="middle" font-weight="700">↑</text>
+      <text x="46" y="70" fill="#374151">Salary Deposit</text>
+      <text x="250" y="70" fill="#9ca3af">Income</text>
+      <text x="500" y="70" fill="#9ca3af">Jun 1, 2024</text>
+      <text x="1060" y="70" fill="#10b981" text-anchor="end">+$3,200</text>
+    </g>
+  </g>
+</svg>
