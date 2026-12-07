@@ -125,13 +125,13 @@ const About: React.FC<AboutSectionProps> = ({
           >
             <motion.p variants={fadeInUpVariants} custom={4}>
               I am a Software Engineer with over 2 years of hands-on experience
-              and have completed my M.Sc. in Software Technology from Stuttgart.
+              and an M.Sc. in Software Technology from HFT Stuttgart.
             </motion.p>
             <motion.p variants={fadeInUpVariants} custom={5}>
-              Skilled in Java, Spring Boot, Go, React, Next.js, CI/CD tools, and
-              Docker. I specialize in building full-stack applications, backend
-              services, and deploying applications using cloud-native tools and
-              modern DevOps practices.
+              Experienced in Java Spring Boot microservices and legacy system
+              modernization on Azure at TCS, as well as independently building
+              and operating live full-stack applications with AI integration,
+              self-hosted infrastructure and automated deployments.
             </motion.p>
           </div>
           {isMobile && (

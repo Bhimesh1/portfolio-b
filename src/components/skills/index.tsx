@@ -27,35 +27,44 @@ const Skills: React.FC<SkillsProps> = ({
 
     const skillCategories = [
         {
-            title: "Languages & Frameworks",
+            title: "Programming Languages",
+            items: ["Java", "Python", "Go", "JavaScript", "TypeScript", "C++"],
+        },
+        {
+            title: "Frameworks & Libraries",
             items: [
-                "Java",
-                "Python",
-                "GoLang",
-                "JavaScript",
-                "TypeScript",
-                "C++",
                 "Spring Boot",
-                "Spring Batch",
                 "Spring Security",
+                "Spring Data JPA",
+                "Spring Batch",
+                "Hibernate",
                 "FastAPI",
+                "Node.js",
                 "React",
                 "Next.js",
+                "Prisma",
             ],
         },
         {
-            title: "DevOps & Databases",
+            title: "Databases",
+            items: ["PostgreSQL", "MySQL", "MongoDB"],
+        },
+        {
+            title: "Cloud, DevOps & Tools",
             items: [
-                "Docker",
-                "GitHub Actions",
-                "Jenkins",
-                "NGINX",
                 "Azure",
-                "Minikube (Kubernetes)",
-                "PostgreSQL",
-                "MySQL",
-                "MongoDB",
-                "H2",
+                "AWS S3",
+                "Docker",
+                "Kubernetes",
+                "Jenkins",
+                "GitHub Actions",
+                "NGINX",
+                "Prometheus",
+                "Grafana",
+                "Linux",
+                "Git",
+                "Maven",
+                "JUnit",
             ],
         },
         {
@@ -163,7 +172,7 @@ const Skills: React.FC<SkillsProps> = ({
                                     CEFR - C1
                                 </li>
                                 <li>
-                                    <span className="poppins-medium text-gray-2">German:</span> A2
+                                    <span className="poppins-medium text-gray-2">German:</span> A2, currently improving toward B1
                                 </li>
                             </ul>
                         </div>

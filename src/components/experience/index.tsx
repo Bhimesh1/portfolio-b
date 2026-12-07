@@ -32,7 +32,7 @@ const Experience: React.FC<ExperienceProps> = ({
             period: "10/2024 – 10/2025",
             location: "Stuttgart, Germany",
             description:
-                "Built a blockchain-based platform for secure geospatial data sharing using AES-256 encryption, RSA key wrapping, and Ethereum smart contracts. Delivered a FastAPI + React stack with automated Docker & GitHub Actions CI/CD deployment.",
+                "Designed and developed a blockchain-based platform for secure geospatial data sharing using AES-256 encryption, RSA key wrapping and Ethereum smart contracts, minimizing on-chain storage through 32-byte SHA-256 hashes. Built REST APIs with FastAPI (Python) and Web3.py, with a React frontend for geospatial visualization and access control. Automated deployment using Docker, NGINX and GitHub Actions CI/CD, publishing images to Docker Hub for single-command Docker Compose deployment.",
         },
         {
             role: "Full-Stack Developer (Working Student)",
@@ -40,7 +40,7 @@ const Experience: React.FC<ExperienceProps> = ({
             period: "04/2024 – 09/2024",
             location: "Stuttgart, Germany",
             description:
-                "Designed a data ingestion pipeline between Amazon S3 and MongoDB Atlas, cutting manual handling by 60%. Built Grafana dashboards and CI/CD pipelines to improve analytics quality and deployment reliability.",
+                "Designed and implemented a data ingestion pipeline between Amazon S3 and MongoDB Atlas, automating data transfers and reducing manual effort by 75%. Developed Python scripts to standardize student learning data from multiple departments into a unified MongoDB schema, and built Grafana dashboards for student performance analysis, laying the foundation for AI/ML predictive modeling.",
         },
         {
             role: "Software Developer",
@@ -48,7 +48,7 @@ const Experience: React.FC<ExperienceProps> = ({
             period: "05/2022 – 02/2023",
             location: "Mumbai, India",
             description:
-                "Developed Spring Boot microservices for a cloud-based reservation and accounting platform. Supported Azure migration, automated workflows with Spring Batch, and maintained CI/CD pipelines using Jenkins and Git.",
+                "Developed and maintained Java Spring Boot microservices and REST APIs for reservations, pricing and ancillary services in a large-scale car rental platform. Contributed to the incremental modernization of a legacy mainframe system into cloud-native services on Azure, implemented Spring Batch jobs for revenue distribution and accounting workflows, and maintained Jenkins CI/CD pipelines across microservices.",
         },
         {
             role: "Cloud Engineer (Internship)",
